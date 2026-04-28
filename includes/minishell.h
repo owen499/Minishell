@@ -180,6 +180,7 @@ int						run_env(void);
 int						set_directory(char *path, int home);
 void					run_exit(char **args, t_copy *copy);
 int						check_export_name(char *args);
+int						run_head(char **args);
 
 /*
 ** handler

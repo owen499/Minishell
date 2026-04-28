@@ -115,5 +115,7 @@ int			check_builtin(char **args, t_copy *copy)
 	}
 	else if (ft_strequ(args[0], "env"))
 		return (run_env());
+	else if (ft_strequ(args[0], "head"))
+		return (run_head(args));
 	return (0);
 }
