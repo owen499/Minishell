@@ -38,6 +38,7 @@ SRCS		=	srcs/main.c \
 				srcs/builtin/export/handler.c \
 				srcs/builtin/export/print.c \
 				srcs/builtin/exit.c \
+				srcs/builtin/tee.c \
 
 OBJS		=	$(SRCS:.c=.o)
 
